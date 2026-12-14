@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: October 20, 2026
+Last updated: December 14, 2026
 
 Iniminimo LLC, a Wyoming limited liability company (“Iniminimo,” “we,” “us,” or “our”) provides a parent-facing service that allows adult parents and legal guardians to create personalized animated music videos and related content for toddlers and other young children.
 
@@ -122,16 +122,17 @@ We do not use uploaded child photos, child names, child profiles, or generated c
 
 When an adult parent or legal guardian uploads a child’s photo, the Service uses that photo to create a stylized or cartoon character.
 
-The uploaded child photo is sent once to Google Gemini, along with limited descriptors such as age, gender, hair, or appearance descriptors, to generate the stylized character. The original uploaded photo goes only to Google Gemini for this character-generation step and is not sent to downstream AI providers for video, music, voice, or audio alignment.
+The uploaded child photo is sent once to Google Gemini, along with limited descriptors such as age, gender, hair, or appearance descriptors, to generate the stylized character. The original uploaded photo goes only to Google Gemini for this character-generation step and is not sent to downstream AI providers for scene images, video, music, voice, or audio alignment.
 
 After the stylized character is generated, Iniminimo deletes the original uploaded photo from its systems. As a backstop, storage for uploaded photos is configured to expire items remaining in that upload location approximately one day after upload. Iniminimo does not retain original uploaded child photos solely for future complaint handling. For complaints, safety issues, takedowns, or disputes, Iniminimo may retain available relevant non-photo records where reasonably necessary, such as prompts or descriptions, generated outputs, generated cartoon characters, logs, share records, vendor metadata, account or consent records, and payment or credit records where relevant.
 
 Generated character images, prompts, lyrics, audio, text, the child’s first name, and related outputs may be processed by other providers to generate the requested content and screen parent-written inputs for safety. Downstream AI providers do not receive the original uploaded child photo. For example:
 
-1. video animation providers may receive the generated character image, animation prompts, and generated narration audio, which may include the child’s first name spoken aloud;
-2. music generation providers may receive lyrics and style information, which may include the child’s first name;
-3. voice/audio providers may receive spoken text, generated audio, and the child’s first name as needed for voice, text-to-speech, audio alignment, and name pronunciation; and
-4. content-screening AI providers may receive parent-written descriptions or prompts before generation for safety and content screening.
+1. image generation providers may receive the generated character image, reference scene frames, and scene prompts to create the still scene images that are then animated;
+2. video animation providers may receive the generated character image, animation prompts, and generated narration audio, which may include the child’s first name spoken aloud;
+3. music generation providers may receive lyrics and style information, which may include the child’s first name;
+4. voice/audio providers may receive spoken text, generated audio, and the child’s first name as needed for voice, text-to-speech, audio alignment, and name pronunciation; and
+5. content-screening AI providers may receive parent-written descriptions or prompts before generation for safety and content screening.
 
 We describe our current provider categories in more detail below.
 
@@ -145,6 +146,7 @@ Current provider categories include:
 |---|---|---|
 | Hosting, storage, logging, and backups | Hosting the Service, storing content, maintaining logs, backups, and infrastructure. | Account, content, log, backup, device, usage, and technical information. Production environment currently in the United States. |
 | Character generation | Generating a stylized or cartoon character from the uploaded photo and limited descriptors. | Uploaded child photo and limited descriptors such as age, gender, hair, or appearance descriptors. The original uploaded child photo is sent only for this character-generation step and is deleted by Iniminimo after generation as described above. |
+| Scene image generation | Creating still scene images that place the generated character into a theme scene before animation. | Generated character image, reference scene frames, and scene prompts, but not the original uploaded child photo. Processing locations may depend on the image generation provider used. |
 | Video animation | Animating videos using generated character images and animation prompts. | Generated character image, animation prompts, and generated narration audio, which may include the child’s first name spoken aloud, but not the original uploaded child photo. Video animation processing may occur in China. |
 | Music generation | Generating songs from lyrics and style information. | Lyrics and style information, which may include the child’s first name. Processing locations may depend on the music generation provider used. |
 | Voice, text-to-speech, audio alignment, and pronunciation | Generating voice or spoken audio and supporting audio alignment or name pronunciation. | Spoken text, generated audio, and the child’s first name as needed for voice, text-to-speech, audio alignment, and name pronunciation. Processing locations may depend on the voice/audio provider used. |
